@@ -16,13 +16,14 @@
       ],
       "merge_order": ["Getting Started", "Configuration", "Troubleshooting"]
     },
-    "03_rich_aem": {
-      "paths": ["corpus/03-rich-aem/page.md"],
+    "03_rich_dialect": {
+      "paths": ["corpus/03-rich-dialect/page.md"],
+      "image_count_min": 1,
       "pdf_assertions": {
-        "must_contain": ["Experience Manager"],
+        "must_contain": ["Northstar Platform"],
         "image_count_min": 1
       },
-      "asset_prefixes": ["corpus/03-rich-aem/assets/"]
+      "asset_prefixes": ["corpus/03-rich-dialect/assets/"]
     },
     "04_linked_pages": {
       "paths": [

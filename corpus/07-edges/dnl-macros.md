@@ -1,3 +1,5 @@
-# DNL macros
+# DNL and UI control macros
 
-[!DNL Experience Manager] and UICONTROL placeholder for macro normalization tests.
+Use [!DNL Northstar Platform] with the **[!UICONTROL Save]** and **[!UICONTROL Publish]** actions.
+
+Plain product name without macro: Northstar Platform.

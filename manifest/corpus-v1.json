@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "repo_url": "https://github.com/princyz-droid/satscribe-github-e2e-corpus",
+  "branch": "main",
+  "default_branch": "main",
+  "scenarios": {
+    "01_single": {
+      "paths": ["corpus/01-single-page/page.md"],
+      "pdf_assertions": { "must_contain": ["Single Page Title"] }
+    },
+    "02_merge_set": {
+      "paths": [
+        "corpus/02-merge-set/getting-started.md",
+        "corpus/02-merge-set/configuration.md",
+        "corpus/02-merge-set/troubleshooting.md"
+      ],
+      "merge_order": ["Getting Started", "Configuration", "Troubleshooting"]
+    },
+    "03_rich_aem": {
+      "paths": ["corpus/03-rich-aem/page.md"],
+      "pdf_assertions": {
+        "must_contain": ["Experience Manager"],
+        "image_count_min": 1
+      },
+      "asset_prefixes": ["corpus/03-rich-aem/assets/"]
+    },
+    "04_linked_pages": {
+      "paths": [
+        "corpus/04-linked-pages/overview.md",
+        "corpus/04-linked-pages/reference.md"
+      ]
+    },
+    "05_contents_links": {
+      "paths": ["corpus/05-contents-links/toc-only.md"]
+    },
+    "06_nested_paths": {
+      "paths": ["corpus/06-nested-paths/guide/chapter/section.md"]
+    },
+    "07_edges_empty": {
+      "paths": ["corpus/07-edges/empty.md"]
+    },
+    "07_edges_yaml": {
+      "paths": ["corpus/07-edges/yaml-heavy.md"]
+    },
+    "07_edges_dnl": {
+      "paths": ["corpus/07-edges/dnl-macros.md"]
+    },
+    "08_satscribe_samples": {
+      "paths": [
+        "corpus/08-satscribe-samples/smart-merge-intro.md",
+        "corpus/08-satscribe-samples/theme-primary-blue.md"
+      ]
+    }
+  }
+}

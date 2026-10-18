@@ -1,0 +1,10 @@
+# satscribe-github-e2e-corpus (scaffold)
+
+Copy this tree into the private repo `princyz-droid/satscribe-github-e2e-corpus`,
+add `manifest/corpus-v1.json` (copy from `../corpus-v1.example.json`), and
+replace placeholder pages with Adobe-synced content per epic #144 Phase 2.
+
+```bash
+cp -R scripts/github_e2e/scaffold/* /path/to/satscribe-github-e2e-corpus/
+cp scripts/github_e2e/corpus-v1.example.json /path/to/satscribe-github-e2e-corpus/manifest/corpus-v1.json
+```

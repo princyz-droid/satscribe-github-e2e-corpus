@@ -1,0 +1,2 @@
+- [Getting Started](../02-merge-set/getting-started.md)
+- [Configuration](../02-merge-set/configuration.md)

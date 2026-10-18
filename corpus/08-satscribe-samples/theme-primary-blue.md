@@ -1,3 +1,5 @@
-# Theme sample
+# Theme primary blue {#theme-primary-blue}
 
-Use blue theme when generating PDF from this page.
+When generating PDF from this page, prefer the **blue** theme option in the product UI.
+
+**CORPUS_THEME_BLUE**

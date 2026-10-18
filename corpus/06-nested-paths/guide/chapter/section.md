@@ -1,3 +1,7 @@
-# Nested Section
+# Deep nested section {#nested-section}
 
-Deep path for browse filters.
+Path depth: `corpus/06-nested-paths/guide/chapter/section.md`.
+
+>[!IMPORTANT]
+>
+> CORPUS_SENTINEL_NESTED — browse filters should still find this file.

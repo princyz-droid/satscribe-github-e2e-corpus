@@ -1,5 +1,7 @@
-# DNL and UI control macros
+# DNL and UI control macros {#dnl-macros}
 
-Use [!DNL Northstar Platform] with the **[!UICONTROL Save]** and **[!UICONTROL Publish]** actions.
+Product: [!DNL Northstar Platform] with **[!UICONTROL Save]** and plain [!UICONTROL Publish] actions.
 
-Plain product name without macro: Northstar Platform.
+Breadcrumb without blockquote break: Library > Collections > Items.
+
+**CORPUS_SENTINEL_DNL**

@@ -1,48 +1,90 @@
 ---
 title: Ingest digital assets into [!DNL Northstar Platform]
-description: SatScribe-authored fixture for enterprise markdown dialect (macros, admonitions, tables, images).
-feature: Asset Ingestion, Metadata, Upload
+description: SatScribe-authored rich-dialect fixture (macros, admonitions, media, tables).
+feature: Asset Ingestion, Metadata, Upload, Renditions
 role: User, Admin
+product: Northstar Platform
+cloud: hosted
 doc-id: 7f3a9c12-4b5e-4d1a-9c88-001122334455
+mini-toc-levels: 2
 ---
 
 # Ingest digital assets into [!DNL Northstar Platform] {#ingest-assets}
 
-[!DNL Northstar Platform] accepts many file types from local folders and network shares. Uploaded binaries can trigger metadata extraction, rendition generation, and workflow steps configured per folder.
+Use **[!UICONTROL Create]** > **[!UICONTROL Files]** in the [!DNL Assets] console, or drag files from your desktop. Breadcrumb trail: Console > Settings > **[!UICONTROL Asset folders]**.
 
-This page is **original SatScribe test content** (not copied from any vendor doc repo). It exercises the same structural patterns production docs often use.
+[!BADGE Preview]{type=Informative url="https://example.com/northstar/releases"}
 
-## Upload methods {#upload-methods}
+## Supported upload paths {#upload-paths}
 
-| Method | When to use | Primary persona |
-|--------|-------------|-----------------|
-| Web console | Occasional uploads, drag-and-drop | All users |
-| Upload API | Scripted or dynamic ingest | Developer |
-| Desktop sync client | Low-volume desktop workflows | Administrator |
-| Bulk ingest job | Large migrations | Administrator |
+| Method | When to use | Persona |
+|--------|-------------|---------|
+| Web console | Occasional uploads | All users |
+| Upload API | Scripted ingest | Developer |
+| Desktop sync | Low-volume desktop workflows | Administrator |
+| Bulk job | Large migrations | Administrator |
 
->[!IMPORTANT]
->
->Files with names longer than 100 characters may be shortened automatically when published to a CDN profile. Keep names concise for repeatable PDF output in evals.
+### Sample configuration
+
+```python {line-numbers="true" start-line="1"}
+# Corpus fixture — attributes stripped before Pandoc
+BUCKET = "northstar-ingest"
+MAX_CHUNK_MB = 500
+```
+
+## Callouts (PDF admonition boxes) {#callouts}
+
+Each block below maps to `admonitions.lua` / `satscribe-*` LaTeX environments.
 
 >[!NOTE]
 >
->Paused uploads resume from the last completed chunk when the network stabilizes. Partial uploads are removed if you cancel before completion.
+> **CORPUS_SENTINEL_NOTE** — Notes can span multiple lines and include inline **bold** and `code`.
+
+>[!TIP]
+>
+> **CORPUS_SENTINEL_TIP** — Tips may include numbered follow-ups:
+>
+> 1. Verify folder permissions.
+> 1. Confirm renditions finished.
+
+>[!IMPORTANT]
+>
+> **CORPUS_SENTINEL_IMPORTANT** — Long filenames may be shortened when published to a CDN profile.
 
 >[!WARNING]
 >
->Do not upload credentials, license keys, or personal data into shared sandbox folders used for integration tests.
+> **CORPUS_SENTINEL_WARNING** — Do not upload credentials or license keys into shared sandbox folders.
 
-## Console upload {#console-upload}
+>[!CAUTION]
+>
+> **CORPUS_SENTINEL_CAUTION** — Deleting a folder removes partially uploaded chunks for in-flight uploads.
 
-1. In the [!DNL Assets] view, open the destination folder.
-1. Click **[!UICONTROL Create]** > **[!UICONTROL Files]** and select one or more files.
-1. Confirm the upload progress bar reaches 100% before running merge or site builds.
+## Video and related content {#video-related}
 
-![Workflow diagram](assets/placeholder.png)
+>[!VIDEO](https://example.com/media/northstar-upload-overview)
 
-### Metadata checklist {#metadata-checklist}
+>[!MORELIKETHIS]
+>
+> - [Merge set overview](../02-merge-set/getting-started.md)
+> - [YAML edge case](../07-edges/yaml-heavy.md)
+> - [External glossary](https://example.com/docs/glossary)
 
-- Title and description fields match the YAML frontmatter above.
-- Optional `doc-id` is preserved for traceability in exports.
-- Relative image paths under `assets/` resolve after fetch and localize.
+## Collapsible detail {#collapsible}
+
++++Advanced chunk upload behavior
+When a large file fails mid-upload, the client retries from the last acknowledged byte offset. Operators can inspect queue depth from **[!UICONTROL Monitoring]** > **[!UICONTROL Ingest jobs]**.
++++
+
+## Figures {#figures}
+
+![Workflow diagram for [!DNL Northstar Platform] ingest](assets/workflow-diagram.png)
+
+![Placeholder icon](assets/placeholder.png)
+
+## Legacy heading cleanup {#legacy-heading}
+
+## Metadata checklist<a id="metadata-checklist-legacy"></a> {#metadata-checklist}
+
+- Title and description match YAML frontmatter.
+- `doc-id` preserved for traceability.
+- Relative `assets/` paths resolve after `fetch_github_files`.

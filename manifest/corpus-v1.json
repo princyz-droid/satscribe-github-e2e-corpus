@@ -17,11 +17,18 @@
       "merge_order": ["Getting Started", "Configuration", "Troubleshooting"]
     },
     "03_rich_dialect": {
-      "paths": ["corpus/03-rich-dialect/page.md"],
-      "image_count_min": 1,
+      "paths": [
+        "corpus/03-rich-dialect/page.md",
+        "corpus/03-rich-dialect/tables-and-lists.md"
+      ],
+      "image_count_min": 2,
       "pdf_assertions": {
-        "must_contain": ["Northstar Platform"],
-        "image_count_min": 1
+        "must_contain": [
+          "Northstar Platform",
+          "CORPUS_SENTINEL_NOTE",
+          "CORPUS_SENTINEL_TABLES"
+        ],
+        "image_count_min": 2
       },
       "asset_prefixes": ["corpus/03-rich-dialect/assets/"]
     },
@@ -45,6 +52,21 @@
     },
     "07_edges_dnl": {
       "paths": ["corpus/07-edges/dnl-macros.md"]
+    },
+    "07_edges_blocks": {
+      "paths": ["corpus/07-edges/dialect-blocks.md"],
+      "pdf_assertions": {
+        "must_contain": ["CORPUS_EDGE_CAUTION"]
+      }
+    },
+    "07_edges_stripped": {
+      "paths": ["corpus/07-edges/stripped-directives.md"],
+      "pdf_assertions": {
+        "must_contain": [
+          "CORPUS_SENTINEL_AFTER_CONTEXTUALHELP",
+          "CORPUS_SENTINEL_DESKTOP_TAB"
+        ]
+      }
     },
     "08_satscribe_samples": {
       "paths": [

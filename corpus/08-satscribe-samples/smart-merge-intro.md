@@ -1,7 +1,11 @@
-# Smart Merge Intro
+# Smart merge intro {#smart-merge-intro}
 
-Section A.
+## Section Alpha {#section-alpha}
 
-## Section B
+Content for smart-merge ordering tests.
 
-For smart merge ordering tests.
+## Section Beta {#section-beta}
+
+Second section — neutral headings for dialect-neutral AI TOC (#149).
+
+**CORPUS_SMART_MERGE_INTRO**

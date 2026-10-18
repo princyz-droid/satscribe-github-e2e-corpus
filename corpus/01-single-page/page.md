@@ -1,9 +1,17 @@
-# Single Page Title
+# Single Page Title {#single-page}
 
-## First section
+## First section {#first-section}
 
-Bullet one.
+- Bullet one with **emphasis**
+- Bullet two with `inline code`
 
-## Second section
+## Second section {#second-section}
 
-Numbered workflows still work.
+1. Numbered step one
+1. Numbered step two
+
+>[!NOTE]
+>
+> CORPUS_G01_NOTE — single-page admonition smoke test.
+
+**CORPUS_SENTINEL_G01** — end of G-01 fixture.

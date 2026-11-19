@@ -3,7 +3,7 @@
 Copy this tree into the private repo `princyz-droid/satscribe-github-e2e-corpus`,
 add `manifest/corpus-v1.json` (copy from `../corpus-v1.example.json`), and push.
 
-All `corpus/` pages are **original SatScribe content** (macros, admonitions, tables, links, nested paths) for gate tests—not copies from external doc repos.
+All `corpus/` pages are **original SatScribe content** (macros, admonitions, tables, links, nested paths) for gate tests—not copies from external doc repos. Theme brands are not stored here. `09-theme-apply/` names the four scenarios that render these notes with a fixture from `smartpdf-mcp/test/fixtures/theme_corpus/`.
 
 ```bash
 cp -R scripts/github_e2e/scaffold/* /path/to/satscribe-github-e2e-corpus/

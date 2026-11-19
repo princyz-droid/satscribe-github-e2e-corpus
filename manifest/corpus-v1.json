@@ -73,6 +73,40 @@
         "corpus/08-satscribe-samples/smart-merge-intro.md",
         "corpus/08-satscribe-samples/theme-primary-blue.md"
       ]
+    },
+    "09_theme_psd_single": {
+      "paths": ["corpus/01-single-page/page.md"],
+      "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/02-docx-nasa-psd-report-template",
+      "pdf_assertions": {
+        "must_contain": ["Single Page Title"],
+        "fill_hex": "0070C0"
+      }
+    },
+    "09_theme_psd_merge": {
+      "paths": [
+        "corpus/02-merge-set/getting-started.md",
+        "corpus/02-merge-set/configuration.md",
+        "corpus/02-merge-set/troubleshooting.md"
+      ],
+      "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/02-docx-nasa-psd-report-template",
+      "pdf_assertions": { "fill_hex": "0070C0" }
+    },
+    "09_theme_uswds_single": {
+      "paths": ["corpus/01-single-page/page.md"],
+      "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/09-html-uswds-digital-gov",
+      "pdf_assertions": {
+        "must_contain": ["Single Page Title"],
+        "fill_hex": "005EA2"
+      }
+    },
+    "09_theme_uswds_merge": {
+      "paths": [
+        "corpus/02-merge-set/getting-started.md",
+        "corpus/02-merge-set/configuration.md",
+        "corpus/02-merge-set/troubleshooting.md"
+      ],
+      "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/12-brand-zip-uswds",
+      "pdf_assertions": { "fill_hex": "005EA2" }
     }
   }
 }

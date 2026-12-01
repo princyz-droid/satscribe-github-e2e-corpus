@@ -5,8 +5,14 @@
   "default_branch": "main",
   "scenarios": {
     "01_single": {
-      "paths": ["corpus/01-single-page/page.md"],
-      "pdf_assertions": { "must_contain": ["Single Page Title"] }
+      "paths": [
+        "corpus/01-single-page/page.md"
+      ],
+      "pdf_assertions": {
+        "must_contain": [
+          "Single Page Title"
+        ]
+      }
     },
     "02_merge_set": {
       "paths": [
@@ -14,7 +20,11 @@
         "corpus/02-merge-set/configuration.md",
         "corpus/02-merge-set/troubleshooting.md"
       ],
-      "merge_order": ["Getting Started", "Configuration", "Troubleshooting"]
+      "merge_order": [
+        "Getting Started",
+        "Configuration",
+        "Troubleshooting"
+      ]
     },
     "03_rich_dialect": {
       "paths": [
@@ -30,7 +40,9 @@
         ],
         "image_count_min": 2
       },
-      "asset_prefixes": ["corpus/03-rich-dialect/assets/"]
+      "asset_prefixes": [
+        "corpus/03-rich-dialect/assets/"
+      ]
     },
     "04_linked_pages": {
       "paths": [
@@ -39,28 +51,44 @@
       ]
     },
     "05_contents_links": {
-      "paths": ["corpus/05-contents-links/toc-only.md"]
+      "paths": [
+        "corpus/05-contents-links/toc-only.md"
+      ]
     },
     "06_nested_paths": {
-      "paths": ["corpus/06-nested-paths/guide/chapter/section.md"]
+      "paths": [
+        "corpus/06-nested-paths/guide/chapter/section.md"
+      ]
     },
     "07_edges_empty": {
-      "paths": ["corpus/07-edges/empty.md"]
+      "paths": [
+        "corpus/07-edges/empty.md"
+      ]
     },
     "07_edges_yaml": {
-      "paths": ["corpus/07-edges/yaml-heavy.md"]
+      "paths": [
+        "corpus/07-edges/yaml-heavy.md"
+      ]
     },
     "07_edges_dnl": {
-      "paths": ["corpus/07-edges/dnl-macros.md"]
+      "paths": [
+        "corpus/07-edges/dnl-macros.md"
+      ]
     },
     "07_edges_blocks": {
-      "paths": ["corpus/07-edges/dialect-blocks.md"],
+      "paths": [
+        "corpus/07-edges/dialect-blocks.md"
+      ],
       "pdf_assertions": {
-        "must_contain": ["CORPUS_EDGE_CAUTION"]
+        "must_contain": [
+          "CORPUS_EDGE_CAUTION"
+        ]
       }
     },
     "07_edges_stripped": {
-      "paths": ["corpus/07-edges/stripped-directives.md"],
+      "paths": [
+        "corpus/07-edges/stripped-directives.md"
+      ],
       "pdf_assertions": {
         "must_contain": [
           "CORPUS_SENTINEL_AFTER_CONTEXTUALHELP",
@@ -75,10 +103,14 @@
       ]
     },
     "09_theme_psd_single": {
-      "paths": ["corpus/01-single-page/page.md"],
+      "paths": [
+        "corpus/01-single-page/page.md"
+      ],
       "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/02-docx-nasa-psd-report-template",
       "pdf_assertions": {
-        "must_contain": ["Single Page Title"],
+        "must_contain": [
+          "Single Page Title"
+        ],
         "fill_hex": "0070C0"
       }
     },
@@ -89,13 +121,19 @@
         "corpus/02-merge-set/troubleshooting.md"
       ],
       "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/02-docx-nasa-psd-report-template",
-      "pdf_assertions": { "fill_hex": "0070C0" }
+      "pdf_assertions": {
+        "fill_hex": "0070C0"
+      }
     },
     "09_theme_uswds_single": {
-      "paths": ["corpus/01-single-page/page.md"],
+      "paths": [
+        "corpus/01-single-page/page.md"
+      ],
       "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/09-html-uswds-digital-gov",
       "pdf_assertions": {
-        "must_contain": ["Single Page Title"],
+        "must_contain": [
+          "Single Page Title"
+        ],
         "fill_hex": "005EA2"
       }
     },
@@ -106,7 +144,20 @@
         "corpus/02-merge-set/troubleshooting.md"
       ],
       "theme_fixture": "smartpdf-mcp/test/fixtures/theme_corpus/12-brand-zip-uswds",
-      "pdf_assertions": { "fill_hex": "005EA2" }
+      "pdf_assertions": {
+        "fill_hex": "005EA2"
+      }
+    },
+    "09_obsidian_callouts": {
+      "paths": [
+        "corpus/09-obsidian-callouts/callouts.md"
+      ],
+      "pdf_assertions": {
+        "must_contain": [
+          "CORPUS_SENTINEL_NOTE",
+          "Title only"
+        ]
+      }
     }
   }
 }
